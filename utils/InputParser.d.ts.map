@@ -1,0 +1,1 @@
+{"version":3,"file":"InputParser.d.ts","sourceRoot":"","sources":["InputParser.ts"],"names":[],"mappings":"AAAA,qBAAa,WAAW;IACtB,MAAM,CAAC,UAAU,CACf,KAAK,EAAE,MAAM,GACZ;QAAE,OAAO,EAAE,MAAM,CAAC;QAAC,OAAO,EAAE,MAAM,CAAC;QAAC,aAAa,EAAE,MAAM,CAAA;KAAE,GAAG,IAAI;CAUtE"}
