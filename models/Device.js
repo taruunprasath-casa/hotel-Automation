@@ -5,7 +5,7 @@ var DeviceStatus;
 (function (DeviceStatus) {
     DeviceStatus["ON"] = "ON";
     DeviceStatus["OFF"] = "OFF";
-})(DeviceStatus || (exports.DeviceStatus = DeviceStatus = {}));
+})(DeviceStatus = exports.DeviceStatus || (exports.DeviceStatus = {}));
 class Device {
     deviceStatus;
     powerConsumption;
